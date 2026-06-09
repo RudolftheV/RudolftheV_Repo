@@ -1,5 +1,5 @@
 # RudolftheV_Repo
-##-------------WTFISGOINGON-------------
+-------------WTFISGOINGON-------------
 # *Rudolf the V*
 ### About me as a person:
 #### I am an aspiring game designer and developer, trying to make a *FUN-FIRST* indie game with 2 of my best friends.
